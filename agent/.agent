@@ -1,0 +1,8 @@
+﻿{
+  "agentId": 12,
+  "agentName": "DevOpsDemoAgent",
+  "poolId": 11,
+  "poolName": "DevOpsDemoSelfHosted",
+  "serverUrl": "https://dev.azure.com/lathikasabari4/",
+  "workFolder": "_work"
+}

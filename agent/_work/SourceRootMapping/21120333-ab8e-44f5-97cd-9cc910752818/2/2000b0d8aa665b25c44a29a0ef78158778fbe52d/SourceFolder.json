@@ -1,0 +1,26 @@
+﻿{
+  "build_artifactstagingdirectory": "1\\a",
+  "agent_builddirectory": "1",
+  "collectionUrl": "https://dev.azure.com/lathikasabari4/",
+  "definitionName": "DevOpsDemo",
+  "repositoryTrackingInfo": [
+    {
+      "identifier": "self",
+      "repositoryType": "Git",
+      "repositoryUrl": "https://lathikasabari4@dev.azure.com/lathikasabari4/DevOpsDemo/_git/DevOpsDemo",
+      "sourcesDirectory": "1\\s\\DevOpsDemo"
+    }
+  ],
+  "fileFormatVersion": 3,
+  "lastRunOn": "12/19/2025 14:38:39 +05:30",
+  "repositoryType": "Git",
+  "lastMaintenanceAttemptedOn": "",
+  "lastMaintenanceCompletedOn": "",
+  "build_sourcesdirectory": "1\\s",
+  "common_testresultsdirectory": "1\\TestResults",
+  "collectionId": "21120333-ab8e-44f5-97cd-9cc910752818",
+  "definitionId": "2",
+  "hashKey": "2000b0d8aa665b25c44a29a0ef78158778fbe52d",
+  "repositoryUrl": "https://lathikasabari4@dev.azure.com/lathikasabari4/DevOpsDemo/_git/DevOpsDemo",
+  "system": "build"
+}
