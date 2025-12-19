@@ -1,0 +1,34 @@
+# Visual Studio folder
+.vs/
+
+# Build output
+bin/
+obj/
+out/
+
+# User-specific files
+*.user
+*.suo
+*.userosscache
+*.sln.ide
+
+# Mac/VSCode
+.vscode/
+*.code-workspace
+
+# Logs
+*.log
+
+# NuGet
+*.nupkg
+packages/
+
+# Rider IDE
+.idea/
+
+# ASP.NET Core secrets
+**/appsettings.Development.json
+
+# Temporary HTTP files
+*.http
+*.rest
